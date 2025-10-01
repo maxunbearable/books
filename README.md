@@ -54,17 +54,17 @@ Header: `Authorization: Bearer <token>`
 ## Testing
 
 ```bash
-curl http://localhost:5000/books
+curl http://localhost:3000/books
 
-curl -X POST http://localhost:5000/register \
+curl -X POST http://localhost:3000/register \
   -H "Content-Type: application/json" \
   -d '{"username":"test","password":"test"}'
 
-curl -X POST http://localhost:5000/login \
+curl -X POST http://localhost:3000/login \
   -H "Content-Type: application/json" \
   -d '{"username":"test","password":"test"}'
 
-curl -X PUT http://localhost:5000/auth/review/978-0-13-468599-1 \
+curl -X PUT http://localhost:3000/auth/review/978-0-13-468599-1 \
   -H "Content-Type: application/json" \
   -H "Authorization: Bearer YOUR_TOKEN" \
   -d '{"review":"Great book"}'

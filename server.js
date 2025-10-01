@@ -3,7 +3,7 @@ const bodyParser = require('body-parser');
 const jwt = require('jsonwebtoken');
 
 const app = express();
-const PORT = 5000;
+const PORT = 3000;
 const SECRET_KEY = 'bookshop-secret-key';
 
 app.use(bodyParser.json());
